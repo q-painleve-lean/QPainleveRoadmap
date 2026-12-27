@@ -10,3 +10,5 @@ areas here link to Tau Ceti roadmap areas they build on.
 ## Roadmaps
 
 - [Signed cluster modular groups of anticanonical cycles](QPainleveRoadmap/SignedClusterModularGroup/README.md)
+- [有理 q 差分加群の格子の復元](QPainleveRoadmap/QDifferenceLatticeReconstruction/README.md)
+- [トーリック q 接続](QPainleveRoadmap/ToricQConnection/README.md)
