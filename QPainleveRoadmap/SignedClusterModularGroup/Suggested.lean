@@ -1,7 +1,7 @@
 module
 
 public import Mathlib
-public import TauCeti.Algebra.Module.Primitive
+public import TauCeti.Algebra.Module.Primitive.Basic
 public import TauCeti.LinearAlgebra.BilinearForm.Characteristic
 
 /-!
