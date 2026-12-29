@@ -10,6 +10,6 @@ areas here link to Tau Ceti roadmap areas they build on.
 ## Roadmaps
 
 - [Signed cluster modular groups of anticanonical cycles](QPainleveRoadmap/SignedClusterModularGroup/README.md)
-- [有理 q 差分加群の格子の復元](QPainleveRoadmap/QDifferenceLatticeReconstruction/README.md)
-- [トーリック q 接続](QPainleveRoadmap/ToricQConnection/README.md)
-- [普遍 q-Painlevé 超越関数](QPainleveRoadmap/QPainleveTranscendents/README.md)
+- [Lattice reconstruction for rational q-difference modules](QPainleveRoadmap/QDifferenceLatticeReconstruction/README.md)
+- [Toric q-connections](QPainleveRoadmap/ToricQConnection/README.md)
+- [Universal q-Painlevé transcendents](QPainleveRoadmap/QPainleveTranscendents/README.md)
